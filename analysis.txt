@@ -1,0 +1,14 @@
+I used the Weather Analysis data. It had 36 rows of data, the headers, and 7 columns. 
+Each of the rows represented a city in a different month. The dataset included six different months of data. 
+It also included 6 different cities. The dataset gave me information ragarding the city highs and lows, as well as precipitation levels. 
+I got this data by downloading it from Canvas then uploading it to the same file as my code.
+
+After running the dataset through my program, I found that St. George ahs the highest average temperature of 76 degrees. 
+Park City has the lowest average at 25.8 degrees, but that is likely due to the higher elevation. 
+By looking at the groupby results and charts created, it is easy to see that March has the highest precipitation levels with 1.928 inches. 
+
+As previously mentioned, it is evident that Park City is the coldest city. 
+I know that it is because it has a signficantly higher elevation than the other cities, but another user might not have that background. 
+One thing I might want to implement to make my conclusions stronger is to include the elevation levels in the original dataset. 
+From there, you could code the program to compare heat levels and precipitaion in regards to city averages or at least let the user 
+understand why one temperature is so much lower or higher than the other. 
